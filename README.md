@@ -61,11 +61,23 @@ Every second counts when lives are at stake. A streamlined blood bank management
 - **🖥️ Desktop Application**: Administrators manage donors, process donations, track inventory, and coordinate transfusions through a powerful Windows desktop interface
 - **🔌 REST API (.NET 6)**: A robust, well-documented API layer that seamlessly connects mobile and desktop applications to a shared database
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/images/mobile-home.jpg" alt="Mobile Home Dashboard" style="max-width: 280px; width: 100%;"/>
+      <br/>
+      <sub><em>Mobile App – Donor Home</em></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/images/Dashboard.png" alt="Desktop Dashboard" style="max-width: 420px; width: 100%;"/>
+      <br/>
+      <sub><em>Desktop App – Admin Dashboard</em></sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="docs/images/mobile-home.jpg" alt="Mobile Home Dashboard" width="300" style="margin-right: 20px;"/>
-  <img src="docs/images/Dashboard.png" alt="Desktop Dashboard" width="300"/>
-  <br/>
-  <em>Mobile App (Left) ↔ Desktop App (Right) - Seamless Integration</em>
+  <em>Mobile App (Left) ↔ Desktop App (Right) – Seamless Integration</em>
 </p>
 
 > **💡 Note**: The comprehensive **BBMS Desktop Application** with full source code, detailed documentation, and admin features is available in a separate repository: **[BBMS-Project](https://github.com/NourEldeenMahmoud/BBMS-Project)** 🖥️
@@ -138,75 +150,7 @@ flutter run
 
 ## 📱 Screenshots Gallery
 
-### Mobile App Screenshots
-
-<table>
-<tr>
-<td width="50%">
-  <p align="center"><strong>Login Screen</strong></p>
-  <img src="docs/images/mobile-login.jpg" alt="Mobile Login"/>
-  <p align="center"><em>Secure authentication with phone number</em></p>
-</td>
-<td width="50%">
-  <p align="center"><strong>Registration</strong></p>
-  <img src="docs/images/mobile-register.jpg" alt="Mobile Register"/>
-  <p align="center"><em>Quick and easy donor registration</em></p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <p align="center"><strong>Home Dashboard</strong></p>
-  <img src="docs/images/mobile-home.jpg" alt="Mobile Home"/>
-  <p align="center"><em>Overview of appointments and stats</em></p>
-</td>
-<td width="50%">
-  <p align="center"><strong>Profile Management</strong></p>
-  <img src="docs/images/mobile-profile.jpg" alt="Mobile Profile"/>
-  <p align="center"><em>Personal information and settings</em></p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <p align="center"><strong>Appointment Scheduling</strong></p>
-  <img src="docs/images/mobile-schedule.jpg" alt="Mobile Schedule"/>
-  <p align="center"><em>Book and manage donation appointments</em></p>
-</td>
-<td width="50%">
-  <p align="center"><strong>Notifications</strong></p>
-  <img src="docs/images/mobile-notifications.jpg" alt="Mobile Notifications"/>
-  <p align="center"><em>Stay updated with real-time alerts</em></p>
-</td>
-</tr>
-</table>
-
-### Desktop App Screenshots
-
-<table>
-<tr>
-<td width="50%">
-  <p align="center"><strong>Admin Dashboard</strong></p>
-  <img src="docs/images/Dashboard.png" alt="Desktop Dashboard"/>
-  <p align="center"><em>Comprehensive overview of blood bank operations</em></p>
-</td>
-<td width="50%">
-  <p align="center"><strong>Donor Management</strong></p>
-  <img src="docs/images/ManageDonors.png" alt="Manage Donors"/>
-  <p align="center"><em>Complete donor database management</em></p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <p align="center"><strong>Donation Processing</strong></p>
-  <img src="docs/images/Donate.png" alt="Donation Processing"/>
-  <p align="center"><em>Record and process blood donations</em></p>
-</td>
-<td width="50%">
-  <p align="center"><strong>Blood Match Finding</strong></p>
-  <img src="docs/images/FindAMatch.png" alt="Find A Match"/>
-  <p align="center"><em>Intelligent blood matching system</em></p>
-</td>
-</tr>
-</table>
+> This section has been intentionally simplified. Key mobile and desktop views are showcased in the **Project Story**, **Demo**, and **Step-by-Step Walkthrough** sections above.
 
 ---
 
@@ -244,7 +188,7 @@ flutter run
 ### Step 3: Admin Processing
 
 <p align="center">
-  <img src="docs/images/Donate.png" alt="Step 3: Admin Processing" width="300"/>
+  <img src="docs/images/Donate.png" alt="Step 3: Admin Processing" width="480"/>
 </p>
 
 **What happens:**
@@ -509,44 +453,6 @@ sequenceDiagram
 
 ---
 
-## 🧪 Testing
-
-### API Testing
-
-Use Swagger UI or Postman to test endpoints:
-
-```bash
-# Example: Login
-curl -X POST http://localhost:5000/api/Auth/login \
-  -H "Content-Type: application/json" \
-  -d '{"phoneNumber": "01012345678", "password": "password123"}'
-```
-
-### Mobile App Testing
-
-```bash
-# Run tests
-cd bbms_mobile
-flutter test
-
-# Run on specific device
-flutter run -d <device-id>
-```
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. **Fork the repository**
-2. **Create a feature branch** (`git checkout -b feature/AmazingFeature`)
-3. **Commit your changes** (`git commit -m 'Add some AmazingFeature'`)
-4. **Push to the branch** (`git push origin feature/AmazingFeature`)
-5. **Open a Pull Request**
-
----
-
 ## 📝 License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
@@ -564,26 +470,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail)](mailto:your.email@example.com)
 
 </div>
-
----
-
-## 🙏 Acknowledgments
-
-- **Blood Bank Administrators** for their valuable feedback
-- **Open Source Community** for amazing tools and libraries
-- **Flutter Team** for the incredible mobile framework
-- **.NET Team** for robust backend technologies
-
----
-
-## ⭐ Show Your Support
-
-If you find this project helpful, please consider:
-
-- ⭐ **Starring** this repository
-- 🍴 **Forking** the project
-- 🐛 **Reporting** bugs
-- 💡 **Suggesting** new features
 
 ---
 
