@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BBMS-Presentation.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\BBMS-WebAPI\\BBMS-WebAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
